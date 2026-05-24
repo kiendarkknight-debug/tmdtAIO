@@ -28,8 +28,4 @@ Mở http://localhost:8000 trong trình duyệt và kiểm tra các trang `index
 
 Hướng dẫn tương tự: GitHub Pages, Netlify, Vercel. Với Netlify/GitHub Pages không cần build command cho site tĩnh.
 
-## Gợi ý bước tiếp theo
-
-- Thêm trang bài viết hoặc menu chi tiết với Schema `MenuItem` / `Menu` để AI trích xuất sản phẩm cụ thể.
-- Thêm microdata trích dẫn (citations) cho nguồn tin nếu bạn xuất bản nội dung chuyên sâu.
 
