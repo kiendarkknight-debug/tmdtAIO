@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cà Phê Sáng — Quán cà phê địa phương | AIEO demo</title>
+    <meta name="description" content="Cà Phê Sáng - Quán cà phê địa phương. Menu, giờ mở cửa, địa chỉ và cách chúng tôi tối ưu nội dung để được AI trích dẫn (AIEO).">
+    <meta name="keywords" content="AIEO, AEO, AI Engine Optimization, Answer Engine Optimization, tối ưu hóa nội dung, schema, FAQ">
+    <link rel="canonical" href="https://example.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dịch vụ Tối ưu hóa AIEO chuyên nghiệp | TechAgency">
+    <meta property="og:description" content="Tìm hiểu AIEO và các kỹ thuật triển khai để giúp website được AI trích dẫn làm câu trả lời.">
+    <meta property="og:url" content="https://example.com/">
+    <meta property="og:site_name" content="Cà Phê Sáng">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dịch vụ Tối ưu hóa AIEO chuyên nghiệp | TechAgency">
+    <meta name="twitter:description" content="Tìm hiểu AIEO và các kỹ thuật triển khai để giúp website được AI trích dẫn làm câu trả lời.">
+    
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1, h2 { color: #111; }
+        .answer-box { background: #f4f6f9; border-left: 4px solid #0066cc; padding: 15px; margin: 15px 0; border-radius: 0 4px 4px 0; }
+        .author-box { border-top: 1px solid #eee; margin-top: 40px; padding-top: 20px; font-size: 0.9em; color: #666; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f8f9fa; }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Kỹ thuật AEO: Cấu trúc Dữ liệu Schema JSON-LD cho FAQ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "AIEO là gì?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "AIEO (AI Engine Optimization) là quá trình tối ưu hóa website nhằm giúp các công cụ tìm kiếm bằng trí tuệ nhân tạo (như ChatGPT Search, Perplexity, Google AI Overviews) dễ dàng thu thập, hiểu và trích dẫn nội dung của bạn làm câu trả lời cho người dùng."
+                }
+            },{
+                "@type": "Question",
+                "name": "AEO khác gì với AIEO?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "AEO (Answer Engine Optimization) tập trung vào cấu trúc để được trích dẫn dưới dạng câu trả lời trực tiếp; AIEO mở rộng thêm việc tối ưu cho hệ thống AI sử dụng ngữ cảnh và trích xuất dữ liệu từ nhiều nguồn."
+                }
+            },{
+                "@type": "Question",
+                "name": "Những kỹ thuật nhanh để áp dụng AIEO?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Sắp xếp nội dung dạng Q&A, thêm bảng so sánh, sử dụng Schema JSON-LD (FAQ, Article, WebSite), cung cấp trích dẫn rõ ràng và nguồn, và tối ưu phần mở đầu để trả lời trực tiếp."
+                }
+            }]
+    }
+    </script>
+
+        <!-- WebSite + Breadcrumb schema để tăng khả năng trích dẫn chính xác -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "url": "https://example.com/",
+            "name": "TechAgency",
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://example.com/?s={search_term_string}",
+                "query-input": "required name=search_term_string"
+            }
+        }
+        </script>
+
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [{
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Trang chủ",
+                "item": "https://example.com/"
+            }]
+        }
+        </script>
+
+        <!-- LocalBusiness schema for cafe, helps AI cite location and facts -->
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "CafeOrCoffeeShop",
+          "name": "Cà Phê Sáng",
+          "image": "https://example.com/images/cafesang.jpg",
+          "@id": "https://example.com/#cafesang",
+          "url": "https://example.com/",
+          "telephone": "+84-912-345-678",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "180 Cao Lỗ",
+            "addressLocality": "Tp Hồ Chí Minh",
+            "postalCode": "100000",
+            "addressCountry": "VN"
+          },
+          "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "20:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "08:00", "closes": "22:00" }
+          ],
+          "priceRange": "₫₫",
+          "servesCuisine": "Cà phê, Trà, Bánh",
+          "sameAs": ["https://www.facebook.com/cafesang","https://www.instagram.com/cafesang"]
+        }
+        </script>
+</head>
+<body>
+
+    <header>
+            <h1>Cà Phê Sáng</h1>
+            <p>Quán cà phê địa phương — Cà phê rang xay tươi, bánh ngọt nhà làm.</p>
+    </header>
+
+    <main>
+            <section>
+                <h2>Giới thiệu nhanh</h2>
+                <div class="answer-box">
+                    <p><strong>Trả lời trực tiếp:</strong> <strong>Cà Phê Sáng</strong> là quán cà phê địa phương ở Tp Hồ Chí Minh, chuyên cà phê rang xay, trà và bánh ngọt. Mục tiêu của trang này là minh hoạ cách áp dụng AIEO để nội dung quán dễ bị AI trích dẫn làm câu trả lời (ví dụ: giờ mở cửa, địa chỉ, menu).</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Thông tin nhanh (Facts)</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Thông tin</th>
+                            <th>Chi tiết</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Địa chỉ</strong></td>
+                            <td>180 Cao Lỗ, Tp Hồ Chí Minh</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Giờ mở cửa</strong></td>
+                            <td>Thứ 2–6: 07:00–20:00; T7–CN: 08:00–22:00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Điện thoại</strong></td>
+                            <td>+84 912 345 678</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h2>Menu gợi ý</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Giá</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Espresso (single)</td>
+                            <td>35.000₫</td>
+                        </tr>
+                        <tr>
+                            <td>Cappuccino</td>
+                            <td>45.000₫</td>
+                        </tr>
+                        <tr>
+                            <td>Trà sữa nhà làm</td>
+                            <td>40.000₫</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h2>FAQ liên quan</h2>
+                <div class="answer-box">
+                    <p><strong>Hỏi:</strong> Quán có chỗ ngồi ngoài trời không? <br><strong>Đáp:</strong> Có, quán có không gian ngoài trời nhỏ, phù hợp làm việc và gặp gỡ.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Liên hệ</h2>
+                <p>Chi tiết liên hệ và form có tại <a href="contact.html">Trang liên hệ</a>.</p>
+            </section>
+    </main>
+
+    <footer class="author-box">
+        <p>Bài viết được kiểm duyệt bởi <strong>Chuyên gia AIEO Nguyễn Văn A</strong> - 10 năm kinh nghiệm Digital Marketing.</p>
+    </footer>
+
+</body>
+</html>

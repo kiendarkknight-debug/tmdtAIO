@@ -1,0 +1,9 @@
+# TechAgency - AIEO Services
+
+## Về chúng tôi
+Cung cấp dịch vụ cấu trúc dữ liệu và tối ưu hóa câu trả lời (AEO) cho doanh nghiệp đón đầu xu hướng tìm kiếm AI.
+
+## Các thông tin cốt lõi
+- AIEO là gì: Tối ưu hóa website phục vụ các mô hình ngôn ngữ lớn (LLMs) thu thập thông tin.
+- Kỹ thuật triển khai: Schema JSON-LD, cấu trúc dữ liệu phẳng, tối ưu hóa câu trả lời dạng 40-60 từ, tệp hướng dẫn AI.
+- Liên hệ dịch vụ: info@techagency.example.com
